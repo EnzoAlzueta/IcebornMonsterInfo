@@ -1,8 +1,10 @@
 # Iceborn Monster Info
 
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/imkyril)
+
 An in-game health display for **Monster Hunter World: Iceborne**. Follow each large monster in a separate row with its name, current HP, maximum HP and remaining percentage.
 
-![Monster health panel with Kulu-Ya-Ku and Great Jagras (Gran Jagras in Spanish). HUD preview with sample data.](assets/readme/hud-detail.png)
+![Monster health panel with Kulu-Ya-Ku and Great Jagras. HUD preview with sample data.](assets/readme/hud-detail.png)
 
 **0.1.0-dev.4 — DX11 beta.** Each Iceborn Monster Info ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.19 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornMonsterInfo/releases).
 
