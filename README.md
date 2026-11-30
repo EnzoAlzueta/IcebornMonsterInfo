@@ -2,11 +2,11 @@
 
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/imkyril)
 
-An in-game health display for **Monster Hunter World: Iceborne**. Follow each large monster in a separate row with its name, current HP, maximum HP and remaining percentage.
+Track current and maximum monster health. In Core dev.21, choose Full, Compact or Numbers only under Monster health. Set scale and use Move HUD to position the indicator.
 
 ![Monster health panel with Kulu-Ya-Ku and Great Jagras. HUD preview with sample data.](assets/readme/hud-detail.png)
 
-**0.1.0-dev.4 — DX11 beta.** Each Iceborn Monster Info ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.19 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornMonsterInfo/releases).
+**0.1.0-dev.4 — DX11 beta.** Each Iceborn Monster Info ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.21 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornMonsterInfo/releases).
 
 [Install](#install) · [Controls](#default-controls) · [Language](#language) · [Validation](#validation) · [Build](#build-and-contribute)
 
@@ -22,20 +22,16 @@ Close the game. From Steam, choose **Manage → Browse local files**. Extract on
 
 | Your setup | ZIP to use |
 |---|---|
-| Clean game folder with no root loader | **Clean Install** includes the suite bootstrap. |
-| Stracker already loads plugins, or the suite bootstrap works | **Existing Loader** installs the files under `nativePC`. |
-| Adding a second tracker to this release | **Existing Loader** uses the same shared Core files. |
+| Clean game folder with no root loader | Copy nativePC and the root xinput9_1_0.dll from the ZIP. |
+| Stracker already loads plugins, or the suite bootstrap works | Copy only nativePC from the ZIP. |
+| Adding a second tracker to this release | Copy only nativePC. The shared Core files match across this release. |
 
 Keep any existing root loader, settings and hunt files. The standalone Damage Meter bootstrap loads only the meter. Running both mods requires a loader that also loads the suite adapter from `nativePC/plugins`. Keep newer shared files when adding an older package.
 
 ## Default controls
 
-| Key or setting | Action |
-|---|---|
-| F6 | Open Core settings, then select Monster health. |
-| Arrow keys / Enter | Select, adjust or toggle an option. |
-| M / Esc | Move the panel / leave the current view. |
-| F10 | Open Core settings alongside a legacy Damage Meter. |
+Open Settings (F6 by default), select Monster health, and click Health display or press Enter to cycle Full, Compact and Numbers only. Adjust Scale and use Move HUD (M) to position the indicator. Settings are saved automatically.
+
 
 ## When a bar appears
 
@@ -57,7 +53,7 @@ Active-quest samples tracked Kulu-Ya-Ku and Tzitzi-Ya-Ku independently. In a bui
 
 With Core dev.19, the player confirmed that the health bar displayed Gran Jagras during solo quest 67106 with the game set to Spanish.
 
-Isolated DX11 rendering tests with Core dev.19 covered all 13 interface languages and the Latin American Spanish variant.
+Isolated DX11 rendering tests covered all 13 interface languages and the Latin American Spanish variant.
 
 ## Troubleshooting and removal
 
