@@ -1,6 +1,6 @@
 [center][size=6][b]ICEBORN MONSTER INFO[/b][/size]
 Monster HP • Multi-target hunts • Adjustable health bars
-[b]0.1.0-dev.4 — DX11 beta[/b]
+[b]0.1.0-dev.4 — DX11/DX12 beta[/b]
 
 [size=4][b]See which monster took the hit[/b][/size]
 Track each supported large monster in a separate row. Watch its current HP, maximum HP and remaining percentage as the fight unfolds.
@@ -16,7 +16,7 @@ Keep separate rows for multiple monsters, including two of the same species.
 Adjust position, scale, visibility and foreground and background opacity.
 
 [size=4][b]Download[/b][/size]
-One standard ZIP for new installations and updates. Includes this tracker and Iceborn Suite Core dev.21.
+One standard ZIP for new installations and updates. Includes this tracker and Iceborn Suite Core dev.22.
 
 [size=4][b]Installation[/b][/size]
 Close the game and open the folder containing MonsterHunterWorld.exe (Steam → Manage → Browse local files).
@@ -34,13 +34,14 @@ By default, a monster appears after an observed HP drop. Turn on Always show in 
 The HUD follows the game language selected in Steam. Supported languages are English, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Simplified Chinese, Traditional Chinese, Russian, Polish and Arabic. Latin American Spanish uses Spanish menus and its own game text. Monster names use the game's text. For example, Great Jagras appears as Gran Jagras in Spanish. To override detection, set Language under [ui] in nativePC/IcebornSuite/user/core.ini (for example, Language=es-419). Restart after editing the file.
 
 [size=4][b]Requirements and known limits[/b][/size]
-[b]Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11.[/b]
+[b]Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11 or DirectX 12.[/b]
 HP readings are sampled. A row's disappearance alone does not establish whether the monster was captured.
 
 [size=4][b]0.1.0-dev.4 validation[/b][/size]
 Active-quest samples tracked Kulu-Ya-Ku and Tzitzi-Ya-Ku independently. In a build 421810 solo hunt with Core dev.18, the player confirmed the health bar responded to a hit.
 With Core dev.19, the player confirmed that the health bar displayed Gran Jagras during solo quest 67106 with the game set to Spanish.
 Core dev.21 passed isolated DX11 settings, rendering and localization checks.
+Core dev.22 adds DirectX 12 support: the player confirmed the HUD in DX12 and DX11 in the game, and isolated DX12 rendering tests passed in both load orders with the Damage Meter.
 
 [size=4][b]Troubleshooting and removal[/b][/size]
 Check nativePC/IcebornSuite/user/core-dev5.log for the supported build and loaded modules. Preserve core.ini and the Damage Meter settings, history and hunt archive.

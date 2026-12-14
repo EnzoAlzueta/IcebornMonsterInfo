@@ -2,11 +2,11 @@
 
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/imkyril)
 
-Track current and maximum monster health. In Core dev.21, choose Full, Compact or Numbers only under Monster health. Set scale and use Move HUD to position the indicator.
+Track current and maximum monster health. In Core dev.21 and later, choose Full, Compact or Numbers only under Monster health. Set scale and use Move HUD to position the indicator.
 
 ![Monster health panel with Kulu-Ya-Ku and Great Jagras. HUD preview with sample data.](assets/readme/hud-detail.png)
 
-**0.1.0-dev.4 — DX11 beta.** Each Iceborn Monster Info ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.21 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornMonsterInfo/releases).
+**0.1.0-dev.4 — DX11/DX12 beta.** Each Iceborn Monster Info ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.22 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornMonsterInfo/releases).
 
 [Install](#install) · [Controls](#default-controls) · [Language](#language) · [Validation](#validation) · [Build](#build-and-contribute)
 
@@ -43,7 +43,7 @@ The HUD follows the game language selected in Steam. Supported languages are Eng
 
 ## Requirements and limits
 
-Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11.
+Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810, DirectX 11 or DirectX 12 (DirectX 12 requires Core dev.22 or later).
 
 HP readings are sampled. A row's disappearance alone does not establish whether the monster was captured.
 
